@@ -1,0 +1,10 @@
+{
+  "name": "drew-rebalance",
+  "version": "0.0.1",
+  "title": "drew rebalance",
+  "author": "drew",
+  "factorio_version": "2.1",
+  "dependencies": ["base >= 2.1", "space-age >= 2.1"],
+  "description": "Rebalance changes to recipes, technologies, modules, and machine base stats.",
+  "space_travel_required": true
+}
