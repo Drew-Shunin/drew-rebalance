@@ -1,20 +1,20 @@
 -- map colors
-pcall(function()
-    data.raw["assembling-machine"]["captive-biter-spawner"].map_color = { 190, 142, 105 }
-    data.raw["asteroid-collector"]["asteroid-collector"].map_color = { 255, 255, 255 }
-    data.raw["rocket-silo"]["rocket-silo"].map_color = { 118, 114, 97 }
-    data.raw["heat-pipe"]["heat-pipe"].map_color = { 255, 73, 17 }
-    data.raw["fusion-reactor"]["fusion-reactor"].map_color = { 231, 114, 190 }
-    data.raw["fusion-generator"]["fusion-generator"].map_color = { 231, 114, 190 }
-    data.raw["lightning-attractor"]["lightning-rod"].map_color = { 140, 162, 175 }
-    data.raw["lightning-attractor"]["lightning-collector"].map_color = { 140, 162, 175 }
-    data.raw["lab"]["biolab"].map_color = { 255, 153, 255 }
-    data.raw["thruster"]["thruster"].map_color = { 110, 0, 203 }
-    data.raw["cargo-landing-pad"]["cargo-landing-pad"].map_color = { 180, 174, 170 }
-    data.raw["space-platform-hub"]["space-platform-hub"].map_color = { 180, 174, 170 }
-    data.raw["cargo-bay"]["cargo-bay"].map_color = { 180, 174, 170 }
-    data.raw["cargo-bay"]["landing-pad-unloading-bay"].map_color = { 131, 65, 56 }
-end)
+-- pcall(function()
+--     data.raw["assembling-machine"]["captive-biter-spawner"].map_color = { 190, 142, 105 }
+--     data.raw["asteroid-collector"]["asteroid-collector"].map_color = { 255, 255, 255 }
+--     data.raw["rocket-silo"]["rocket-silo"].map_color = { 118, 114, 97 }
+--     data.raw["heat-pipe"]["heat-pipe"].map_color = { 255, 73, 17 }
+--     data.raw["fusion-reactor"]["fusion-reactor"].map_color = { 231, 114, 190 }
+--     data.raw["fusion-generator"]["fusion-generator"].map_color = { 231, 114, 190 }
+--     data.raw["lightning-attractor"]["lightning-rod"].map_color = { 140, 162, 175 }
+--     data.raw["lightning-attractor"]["lightning-collector"].map_color = { 140, 162, 175 }
+--     data.raw["lab"]["biolab"].map_color = { 255, 153, 255 }
+--     data.raw["thruster"]["thruster"].map_color = { 110, 0, 203 }
+--     data.raw["cargo-landing-pad"]["cargo-landing-pad"].map_color = { 180, 174, 170 }
+--     data.raw["space-platform-hub"]["space-platform-hub"].map_color = { 180, 174, 170 }
+--     data.raw["cargo-bay"]["cargo-bay"].map_color = { 180, 174, 170 }
+--     data.raw["cargo-bay"]["landing-pad-unloading-bay"].map_color = { 131, 65, 56 }
+-- end)
 
 -- vulcanis steam changes
 pcall(function()
@@ -187,4 +187,15 @@ end)
 pcall(function()
     data["raw"]["recipe"]["production-science-pack"]["surface_conditions"] = { { min = 800, max = 2000, property = "pressure" } }
     data["raw"]["recipe"]["utility-science-pack"]["surface_conditions"] = { { min = 800, max = 2000, property = "pressure" } }
+end)
+
+-- space science
+pcall(function()
+    data.raw["recipe"]["space-science-pack"].categories = { "centrifuging" }
+    data.raw["recipe"]["space-science-pack"].ingredients = {
+        { type = "item", name = "uranium-235", amount = 1 },
+        { type = "item", name = "iron-plate",  amount = 3 },
+        { type = "item", name = "carbon",      amount = 2 },
+        { type = "item", name = "ice",         amount = 1 }
+    }
 end)
