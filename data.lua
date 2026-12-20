@@ -31,8 +31,8 @@ end)
 -- foundry
 pcall(function()
     data["raw"]["assembling-machine"]["foundry"]["effect_receiver"]["base_effect"]["productivity"] = 0.4
-    data["raw"]["recipe"]["molten-iron"]["ingredients"][2]["amount"] = 2
-    data["raw"]["recipe"]["molten-copper"]["ingredients"][2]["amount"] = 2
+    data["raw"]["recipe"]["iron-ore-melting"]["ingredients"][2]["amount"] = 2
+    data["raw"]["recipe"]["copper-ore-melting"]["ingredients"][2]["amount"] = 2
     data["raw"]["recipe"]["molten-iron-from-lava"]["ingredients"][2]["amount"] = 5
     data["raw"]["recipe"]["molten-copper-from-lava"]["ingredients"][2]["amount"] = 5
     data["raw"]["recipe"]["concrete-from-molten-iron"]["allow_productivity"] = false
